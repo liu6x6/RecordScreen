@@ -26,6 +26,12 @@ struct ReceiverScreen: View {
                 Button("Find iPhone Screen", systemImage: "rectangle.on.rectangle") {
                     isShowingScreenPicker = true
                 }
+                Button("Choose Recording Folder", systemImage: "folder.badge.gearshape") {
+                    Task {
+                        await recordingCoordinator.chooseRecordingFolder()
+                    }
+                }
+                .disabled(recordingCoordinator.recordingService.state.isBusy)
                 recordingButton
                 Button("Start Receiver") {
                     Task {
@@ -91,6 +97,13 @@ struct ReceiverScreen: View {
                     .foregroundStyle(AppTheme.Color.secondaryText)
                     .lineLimit(2)
                     .multilineTextAlignment(.trailing)
+            }
+            if let recordingFolder = recordingCoordinator.recordingService.recordingFolderDescription {
+                Label(recordingFolder, systemImage: "folder")
+                    .font(.caption)
+                    .foregroundStyle(AppTheme.Color.secondaryText)
+                    .lineLimit(1)
+                    .truncationMode(.middle)
             }
         }
         .padding(AppTheme.Spacing.large)

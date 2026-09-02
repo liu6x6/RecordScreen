@@ -63,6 +63,11 @@ final class RecordingService: ObservableObject {
     private var frameSize: CGSize?
     private var lastPresentationTime: CMTime?
     private var droppedFrameCount = 0
+    private let destinationService = RecordingDestinationService()
+
+    var recordingFolderDescription: String? {
+        destinationService.selectedDirectoryDescription
+    }
 
     func beginRecording() async -> Bool {
         guard !state.isBusy else {
@@ -74,10 +79,9 @@ final class RecordingService: ObservableObject {
         state = .preparing
 
         do {
-            let destination = try await Task.detached(priority: .utility) {
-                try Self.makeDestination()
-            }.value
+            let destination = try await destinationService.prepareDestination()
             guard case .preparing = state else {
+                destinationService.releaseAccess()
                 return false
             }
             temporaryURL = destination.temporaryURL
@@ -89,6 +93,24 @@ final class RecordingService: ObservableObject {
         } catch {
             reportFailure(error.localizedDescription)
             return false
+        }
+    }
+
+    func chooseRecordingFolder() async {
+        guard !state.isBusy else {
+            reportFailure("Stop the active recording before changing its destination.")
+            return
+        }
+
+        do {
+            try await destinationService.chooseRecordingParentDirectory()
+            AppLog.recording.info(
+                "Selected recording folder: \(self.recordingFolderDescription ?? "unavailable", privacy: .public)."
+            )
+        } catch RecordingDestinationError.selectionCancelled {
+            AppLog.recording.info("Recording-folder selection was cancelled.")
+        } catch {
+            reportFailure(error.localizedDescription)
         }
     }
 
@@ -161,25 +183,27 @@ final class RecordingService: ObservableObject {
         }
 
         let temporaryURL = temporaryURL
-        clearWriterState()
+        clearWriterState(releasingDirectoryAccess: false)
         state = .failed("Recording stopped before a video frame arrived.")
         if let temporaryURL {
             await Self.removeTemporaryOutput(at: temporaryURL)
         }
+        destinationService.releaseAccess()
     }
 
     func reportFailure(_ message: String) {
         let temporaryURL = temporaryURL
         let writerBox = writer.map(WriterBox.init)
-        clearWriterState()
+        clearWriterState(releasingDirectoryAccess: false)
         state = .failed(message)
         AppLog.recording.error("Recording failed: \(message, privacy: .public)")
 
-        Task.detached(priority: .utility) {
+        Task { @MainActor [weak self] in
             writerBox?.writer.cancelWriting()
             if let temporaryURL {
                 await Self.removeTemporaryOutput(at: temporaryURL)
             }
+            self?.destinationService.releaseAccess()
         }
     }
 
@@ -273,6 +297,7 @@ final class RecordingService: ObservableObject {
             state = .failed(message)
             AppLog.recording.error("Recording finalization failed: \(message, privacy: .public)")
         }
+        destinationService.releaseAccess()
     }
 
     private func registerDroppedFrame(reason: String) {
@@ -293,7 +318,7 @@ final class RecordingService: ObservableObject {
         return "\(Int(frameSize.width))x\(Int(frameSize.height))"
     }
 
-    private func clearWriterState() {
+    private func clearWriterState(releasingDirectoryAccess: Bool = true) {
         writer = nil
         writerInput = nil
         pixelBufferAdaptor = nil
@@ -302,45 +327,9 @@ final class RecordingService: ObservableObject {
         frameSize = nil
         lastPresentationTime = nil
         droppedFrameCount = 0
-    }
-
-    private nonisolated static func makeDestination() throws -> RecordingDestination {
-        let fileManager = FileManager.default
-        guard let documentsURL = fileManager.urls(for: .documentDirectory, in: .userDomainMask).first else {
-            throw RecordingError.documentsDirectoryUnavailable
+        if releasingDirectoryAccess {
+            destinationService.releaseAccess()
         }
-
-        let directory = documentsURL.appendingPathComponent("RecordScreen", isDirectory: true)
-        try fileManager.createDirectory(at: directory, withIntermediateDirectories: true)
-
-        let values = try directory.resourceValues(forKeys: [
-            .volumeAvailableCapacityForImportantUsageKey,
-            .volumeAvailableCapacityKey
-        ])
-        let availableCapacity: Int64
-        if let importantCapacity = values.volumeAvailableCapacityForImportantUsage {
-            availableCapacity = Int64(importantCapacity)
-        } else if let standardCapacity = values.volumeAvailableCapacity {
-            availableCapacity = Int64(standardCapacity)
-        } else {
-            availableCapacity = 0
-        }
-        let minimumFreeSpace: Int64 = 500 * 1024 * 1024
-        guard availableCapacity >= minimumFreeSpace else {
-            throw RecordingError.insufficientDiskSpace(
-                available: availableCapacity,
-                required: minimumFreeSpace
-            )
-        }
-
-        let stem = "RecordScreen-\(Int(Date().timeIntervalSince1970))-\(UUID().uuidString)"
-        let finalURL = directory.appendingPathComponent("\(stem).mov", isDirectory: false)
-        let temporaryURL = directory.appendingPathComponent("\(stem).partial", isDirectory: false)
-        guard !fileManager.fileExists(atPath: finalURL.path),
-              !fileManager.fileExists(atPath: temporaryURL.path) else {
-            throw RecordingError.destinationAlreadyExists
-        }
-        return RecordingDestination(temporaryURL: temporaryURL, finalURL: finalURL)
     }
 
     private nonisolated static func finish(
@@ -364,7 +353,7 @@ final class RecordingService: ObservableObject {
                 do {
                     let fileManager = FileManager.default
                     guard !fileManager.fileExists(atPath: finalURL.path) else {
-                        throw RecordingError.destinationAlreadyExists
+                        throw RecordingDestinationError.destinationAlreadyExists
                     }
                     try fileManager.moveItem(at: temporaryURL, to: finalURL)
                     continuation.resume(returning: .success(finalURL))
@@ -394,7 +383,7 @@ final class RecordingService: ObservableObject {
     }
 }
 
-private struct RecordingDestination: Sendable {
+struct RecordingDestination: Sendable {
     let temporaryURL: URL
     let finalURL: URL
 }
@@ -413,20 +402,11 @@ private enum RecordingFinishResult: Sendable {
 }
 
 private enum RecordingError: LocalizedError {
-    case documentsDirectoryUnavailable
-    case insufficientDiskSpace(available: Int64, required: Int64)
-    case destinationAlreadyExists
     case cannotAddVideoInput
     case writerFailed(String)
 
     var errorDescription: String? {
         switch self {
-        case .documentsDirectoryUnavailable:
-            "The Documents directory is unavailable."
-        case let .insufficientDiskSpace(available, required):
-            "At least \(required / 1_048_576) MB of free disk space is required; only \(available / 1_048_576) MB is available."
-        case .destinationAlreadyExists:
-            "A recording with the generated name already exists."
         case .cannotAddVideoInput:
             "The H.264 video input could not be added to AVAssetWriter."
         case let .writerFailed(message):

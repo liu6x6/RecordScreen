@@ -77,7 +77,7 @@ Continuity Camera 的发现必须使用 `AVCaptureDevice.DiscoverySession` 的 `
 
 在主接收窗口中选择 **WebRTC Stream** 或 **iPhone Camera** 后，点击 **Record**；USB iPhone 屏幕则在独立 **iPhone Screen** 窗口的工具栏中点击 **Record**。录制仅在用户手动点击时开始，且任一时刻只能录制一个来源；开始接收或打开预览不会自动录制。
 
-文件为**无音频、单视频流、H.264 编码的 MOV**，保存到 `~/Documents/RecordScreen/RecordScreen-<timestamp>-<UUID>.mov`。写入期间使用同目录的唯一 `*.partial` 文件，仅在 `AVAssetWriter.finishWriting` 成功后才移动为最终 `.mov`，绝不会覆盖已有文件。开始前会创建目录并要求至少 **500 MB** 可用空间；空间不足、编码失败或完成失败会显示录制状态并删除临时输出。录制完成状态和 `recording` 日志会显示完整的 `~/Documents/...` 文件路径。
+文件为**无音频、单视频流、H.264 编码的 MOV**。首次点击 **Record** 时，应用会显示 macOS 的 **Choose Recording Folder** 面板；选择用户真实的 `Documents` 后，应用会在其中创建 `RecordScreen` 子目录，生成 `RecordScreen-<timestamp>-<UUID>.mov`。也可提前点击主窗口或 iPhone Screen 窗口工具栏的 **Choose Recording Folder** 更改位置。应用通过 security-scoped bookmark 持久保存用户明确授予的目录权限，因此不会写入 App Sandbox 容器的 `Data/Documents`。写入期间使用同目录的唯一 `*.partial` 文件，仅在 `AVAssetWriter.finishWriting` 成功后才移动为最终 `.mov`，绝不会覆盖已有文件。开始前会创建目录并要求至少 **500 MB** 可用空间；空间不足、编码失败或完成失败会显示录制状态并删除临时输出。录制完成状态和 `recording` 日志会显示实际绝对路径。
 
 编码器会在收到第一帧后按该帧真实宽高创建，因此状态会短暂显示“Waiting for the first video frame”。为避免阻塞 WebRTC 渲染或 AVCapture 回调，背压时会丢弃帧并在 `recording` 日志中节流记录。录制中若来源停止、窗口关闭或 WebRTC 视频轨道消失，会停止接收新帧并正常完成已有内容。AVAssetWriter 不能在同一文件内改变视频尺寸；来源在录制中改变分辨率时，会结束当前文件，用户可重新开始录制。旋转 USB 屏幕窗口只影响预览显示，录制保留设备输出的原始方向。
 
@@ -112,6 +112,7 @@ Continuity Camera 的发现必须使用 `AVCaptureDevice.DiscoverySession` 的 `
 │  └─ AspectRatioWindowConfigurator ── 内容比例与初始窗口尺寸             │
 │  ├─ RecordingCoordinator ── 选择活动来源、挂接/卸载帧回调              │
 │  ├─ RecordingService ── 首帧建 H.264 AVAssetWriter、临时文件完成写入   │
+│  ├─ RecordingDestinationService ── NSOpenPanel、bookmark 与目录授权     │
 │  └─ WebRTCRecordingRenderer ── 将 RTCCVPixelBuffer 交给录制协调器     │
 └────────────────────────────────────────────────────────────────────────┘
 ```
@@ -171,6 +172,7 @@ RecordScreenMac/
     ├── WebRTCReceiver.swift               # Mac WebRTC 接收端
     ├── RecordingCoordinator.swift         # 单来源录制协调
     ├── RecordingService.swift             # H.264 MOV Writer 生命周期
+    ├── RecordingDestinationService.swift  # 文件夹选择与 security-scoped bookmark
     ├── WebRTCRecordingRenderer.swift      # WebRTC CVPixelBuffer bridge
     └── VideoFrameDelivery.swift           # 线程安全帧回调分发
 ```

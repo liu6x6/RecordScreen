@@ -83,6 +83,11 @@ final class RecordingCoordinator: ObservableObject {
         attachFrameSource(source)
     }
 
+    func chooseRecordingFolder() async {
+        await recordingService.chooseRecordingFolder()
+        objectWillChange.send()
+    }
+
     func stopRecording() async {
         guard let source = activeSource else {
             await recordingService.finishRecording()

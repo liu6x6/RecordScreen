@@ -44,6 +44,7 @@
 		AA0000010000000000000039 /* RecordScreenMac/Services/RecordingCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000010000000000000039 /* RecordScreenMac/Services/RecordingCoordinator.swift */; };
 		AA0000010000000000000040 /* RecordScreenMac/Services/VideoFrameDelivery.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000010000000000000040 /* RecordScreenMac/Services/VideoFrameDelivery.swift */; };
 		AA0000010000000000000041 /* RecordScreenMac/Services/WebRTCRecordingRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000010000000000000041 /* RecordScreenMac/Services/WebRTCRecordingRenderer.swift */; };
+		AA0000010000000000000042 /* RecordScreenMac/Services/RecordingDestinationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000010000000000000042 /* RecordScreenMac/Services/RecordingDestinationService.swift */; };
 		CE80C7AD30466C25001DA23A /* RecordScreenShared/Domain/StreamConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000010000000000000001 /* RecordScreenShared/Domain/StreamConnection.swift */; };
 		CE80C7AE30466C25001DA23A /* RecordScreenShared/Networking/Signaling.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000010000000000000002 /* RecordScreenShared/Networking/Signaling.swift */; };
 		CE80C7AF30466C25001DA23A /* RecordScreenShared/Theme/Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000010000000000000003 /* RecordScreenShared/Theme/Theme.swift */; };
@@ -88,6 +89,8 @@
 		AA1000010000000000000039 /* RecordScreenMac/Services/RecordingCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordScreenMac/Services/RecordingCoordinator.swift; sourceTree = SOURCE_ROOT; };
 		AA1000010000000000000040 /* RecordScreenMac/Services/VideoFrameDelivery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordScreenMac/Services/VideoFrameDelivery.swift; sourceTree = SOURCE_ROOT; };
 		AA1000010000000000000041 /* RecordScreenMac/Services/WebRTCRecordingRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordScreenMac/Services/WebRTCRecordingRenderer.swift; sourceTree = SOURCE_ROOT; };
+		AA1000010000000000000042 /* RecordScreenMac/Services/RecordingDestinationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordScreenMac/Services/RecordingDestinationService.swift; sourceTree = SOURCE_ROOT; };
+		AA1000010000000000000043 /* RecordScreenMac/RecordScreenMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RecordScreenMac/RecordScreenMac.entitlements; sourceTree = SOURCE_ROOT; };
 		AA1000010000000000000101 /* RecordScreeniOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RecordScreeniOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA1000010000000000000102 /* RecordScreenMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RecordScreenMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -174,6 +177,8 @@
 				AA1000010000000000000039 /* RecordScreenMac/Services/RecordingCoordinator.swift */,
 				AA1000010000000000000040 /* RecordScreenMac/Services/VideoFrameDelivery.swift */,
 				AA1000010000000000000041 /* RecordScreenMac/Services/WebRTCRecordingRenderer.swift */,
+				AA1000010000000000000042 /* RecordScreenMac/Services/RecordingDestinationService.swift */,
+				AA1000010000000000000043 /* RecordScreenMac/RecordScreenMac.entitlements */,
 			);
 			name = RecordScreenMac;
 			sourceTree = "<group>";
@@ -320,6 +325,7 @@
 				AA0000010000000000000039 /* RecordScreenMac/Services/RecordingCoordinator.swift in Sources */,
 				AA0000010000000000000040 /* RecordScreenMac/Services/VideoFrameDelivery.swift in Sources */,
 				AA0000010000000000000041 /* RecordScreenMac/Services/WebRTCRecordingRenderer.swift in Sources */,
+				AA0000010000000000000042 /* RecordScreenMac/Services/RecordingDestinationService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -393,11 +399,13 @@
 		AA9000010000000000000021 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RecordScreenMac/RecordScreenMac.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = ZH6TQH466Q;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
+				ENABLE_FILE_ACCESS_DOCUMENTS_FOLDER = readwrite;
 				ENABLE_FILE_ACCESS_MOVIES_FOLDER = readwrite;
 				ENABLE_FILE_ACCESS_MUSIC_FOLDER = readwrite;
 				ENABLE_FILE_ACCESS_PICTURE_FOLDER = readwrite;
@@ -431,11 +439,13 @@
 		AA9000010000000000000022 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RecordScreenMac/RecordScreenMac.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = ZH6TQH466Q;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
+				ENABLE_FILE_ACCESS_DOCUMENTS_FOLDER = readwrite;
 				ENABLE_FILE_ACCESS_MOVIES_FOLDER = readwrite;
 				ENABLE_FILE_ACCESS_MUSIC_FOLDER = readwrite;
 				ENABLE_FILE_ACCESS_PICTURE_FOLDER = readwrite;

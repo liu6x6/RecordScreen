@@ -86,6 +86,10 @@ final class IPhoneScreenCaptureService: NSObject, ObservableObject {
             captureSession.addInput(input)
             captureSession.sessionPreset = .high
             if captureSession.canAddOutput(videoOutput) {
+                videoOutput.videoSettings = [
+                    kCVPixelBufferPixelFormatTypeKey as String: kCVPixelFormatType_32BGRA
+                ]
+                videoOutput.alwaysDiscardsLateVideoFrames = true
                 videoOutput.setSampleBufferDelegate(self, queue: videoOutputQueue)
                 captureSession.addOutput(videoOutput)
             } else {
