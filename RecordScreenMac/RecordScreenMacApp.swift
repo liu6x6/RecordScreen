@@ -43,6 +43,7 @@ struct RecordScreenMacApp: App {
             )
                 .frame(minWidth: 760, minHeight: 520)
         }
+        .windowStyle(.hiddenTitleBar)
 
         WindowGroup("iPhone Screen", id: "iphone-screen") {
             IPhoneScreenWindow()
@@ -50,5 +51,6 @@ struct RecordScreenMacApp: App {
                 .environmentObject(recordingCoordinator)
                 .frame(minWidth: 320, minHeight: 240)
         }
+        .windowStyle(.hiddenTitleBar)
     }
 }

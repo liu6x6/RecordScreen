@@ -42,12 +42,6 @@ struct IPhoneScreenWindow: View {
         }
         .toolbar {
             ToolbarItemGroup(placement: .primaryAction) {
-                Button("Choose Recording Folder", systemImage: "folder.badge.gearshape") {
-                    Task {
-                        await recordingCoordinator.chooseRecordingFolder()
-                    }
-                }
-                .disabled(recordingCoordinator.recordingService.state.isBusy)
                 recordingButton
                 Button("Rotate 90 Degrees", systemImage: "rotate.right") {
                     rotationQuarterTurns = (rotationQuarterTurns + 1) % 4

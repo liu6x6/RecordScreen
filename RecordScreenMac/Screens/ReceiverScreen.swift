@@ -15,55 +15,18 @@ struct ReceiverScreen: View {
     @State private var isShowingMacScreenPicker = false
     @State private var isShowingShareSetup = false
     @State private var isShowingShareSheet = false
+    @State private var isShowingRecordingSettings = false
+    @State private var hoveredToolbarHint: String?
 
     var body: some View {
         VStack(alignment: .leading, spacing: AppTheme.Spacing.medium) {
-            HStack {
-                VStack(alignment: .leading, spacing: AppTheme.Spacing.xSmall) {
-                    Text("Receiver")
-                        .font(.title.bold())
-                    Text(receiver.connectedPeerName.map { "Connected to \($0)." } ?? "Discoverable to iPhones on this Wi-Fi network.")
-                        .foregroundStyle(AppTheme.Color.secondaryText)
-                }
-                Spacer()
-                Button("Find iPhone Camera", systemImage: "iphone.and.arrow.forward") {
-                    isShowingCameraPicker = true
-                }
-                Button("Find iPhone Screen", systemImage: "rectangle.on.rectangle") {
-                    isShowingScreenPicker = true
-                }
-                Button("Record Mac Screen", systemImage: "record.circle") {
-                    isShowingMacScreenPicker = true
-                }
-                Button("Share My Screen", systemImage: "antenna.radiowaves.left.and.right") {
-                    isShowingShareSetup = true
-                }
-                Button("Choose Recording Folder", systemImage: "folder.badge.gearshape") {
-                    Task {
-                        await recordingCoordinator.chooseRecordingFolder()
-                    }
-                }
-                .disabled(recordingCoordinator.recordingService.state.isBusy)
-                recordingButton
-                Button("Start Receiver") {
-                    Task {
-                        do {
-                            try await receiver.startReceiving()
-                        } catch {
-                            receiver.report(error)
-                        }
-                    }
-                }
-                .buttonStyle(.borderedProminent)
-                .disabled(receiver.state.isActive)
-            }
-
             Picker("Preview Source", selection: $previewSource) {
                 ForEach(PreviewSource.allCases) { source in
                     Text(source.title).tag(source)
                 }
             }
             .pickerStyle(.segmented)
+            .controlSize(.small)
             .onChange(of: previewSource) { previous, source in
                 Task {
                     await recordingCoordinator.stopRecording(ifActiveSource: previous.recordingSource)
@@ -109,33 +72,38 @@ struct ReceiverScreen: View {
 
             ReceiverStatusCard(state: receiver.state)
 
-            HStack {
-                Button("Stop Receiver", role: .cancel) {
-                    receiver.stopReceiving()
-                }
-                .disabled(!receiver.isReceiving)
-                Spacer()
-                if case let .finished(url) = recordingCoordinator.recordingService.state {
-                    Button("Show in Finder", systemImage: "folder") {
-                        NSWorkspace.shared.activateFileViewerSelecting([url])
-                    }
-                    .controlSize(.small)
-                }
-                Text(recordingCoordinator.recordingService.state.statusText)
-                    .font(.caption)
-                    .foregroundStyle(AppTheme.Color.secondaryText)
-                    .lineLimit(2)
-                    .multilineTextAlignment(.trailing)
+            Text(recordingCoordinator.recordingService.state.statusText)
+                .font(.caption)
+                .foregroundStyle(AppTheme.Color.secondaryText)
+                .lineLimit(1)
+        }
+        .padding(.horizontal, AppTheme.Spacing.medium)
+        .padding(.vertical, AppTheme.Spacing.small)
+        .toolbar {
+            ToolbarItemGroup(placement: .navigation) {
+                receiverToolbarButton
             }
-            if let recordingFolder = recordingCoordinator.recordingService.recordingFolderDescription {
-                Label(recordingFolder, systemImage: "folder")
+            ToolbarItem(placement: .principal) {
+                Text(toolbarHint)
                     .font(.caption)
                     .foregroundStyle(AppTheme.Color.secondaryText)
                     .lineLimit(1)
-                    .truncationMode(.middle)
+                    .animation(AppTheme.Animation.feedback, value: toolbarHint)
+            }
+            ToolbarItemGroup(placement: .primaryAction) {
+                captureControls
+                shareControls
+                recordingControls
+                Button {
+                    isShowingRecordingSettings = true
+                } label: {
+                    Image(systemName: "gearshape")
+                }
+                .help("Recording Settings")
+                .accessibilityLabel("Recording Settings")
+                .toolbarHint("Choose where recordings are saved", hoveredHint: $hoveredToolbarHint)
             }
         }
-        .padding(AppTheme.Spacing.large)
         .sheet(isPresented: $isShowingCameraPicker) {
             ContinuityCameraPickerScreen(
                 cameraService: continuityCamera,
@@ -182,6 +150,12 @@ struct ReceiverScreen: View {
                 shareService: shareService,
                 screenCaptureService: macScreen,
                 onDismiss: { isShowingShareSheet = false }
+            )
+        }
+        .sheet(isPresented: $isShowingRecordingSettings) {
+            RecordingSettingsScreen(
+                recordingCoordinator: recordingCoordinator,
+                onDismiss: { isShowingRecordingSettings = false }
             )
         }
         .alert("Receiver Error", isPresented: Binding(
@@ -234,23 +208,120 @@ struct ReceiverScreen: View {
         }
     }
 
+   
     @ViewBuilder
-    private var recordingButton: some View {
+    private var receiverToolbarButton: some View {
+        if receiver.isReceiving {
+            Button(role: .destructive) {
+                receiver.stopReceiving()
+            } label: {
+                Image(systemName: "stop.fill")
+            }
+            .help("Stop Receiver")
+            .accessibilityLabel("Stop Receiver")
+            .toolbarHint("Stop receiving iPhone connections", hoveredHint: $hoveredToolbarHint)
+        } else {
+            Button {
+                Task {
+                    do {
+                        try await receiver.startReceiving()
+                    } catch {
+                        receiver.report(error)
+                    }
+                }
+            } label: {
+                Image(systemName: "dot.radiowaves.left.and.right")
+            }
+            .help("Start Receiver")
+            .accessibilityLabel("Start Receiver")
+            .toolbarHint("Start receiving iPhone connections", hoveredHint: $hoveredToolbarHint)
+        }
+    }
+
+    private var captureControls: some View {
+        Menu {
+            Button("Find iPhone Camera", systemImage: "iphone.and.arrow.forward") {
+                isShowingCameraPicker = true
+            }
+            Button("Find iPhone Screen", systemImage: "rectangle.on.rectangle") {
+                isShowingScreenPicker = true
+            }
+            Divider()
+            Button("Record Mac Screen", systemImage: "record.circle") {
+                isShowingMacScreenPicker = true
+            }
+        } label: {
+            Image(systemName: "camera")
+        }
+        .help("Capture Sources")
+        .accessibilityLabel("Capture Sources")
+        .toolbarHint("Choose an iPhone or Mac capture source", hoveredHint: $hoveredToolbarHint)
+    }
+
+    private var shareControls: some View {
+        Button {
+            isShowingShareSetup = true
+        } label: {
+            Image(systemName: "antenna.radiowaves.left.and.right")
+        }
+        .help("Share My Screen")
+        .accessibilityLabel("Share My Screen")
+        .toolbarHint("Share the selected Mac screen with another Mac", hoveredHint: $hoveredToolbarHint)
+    }
+
+    @ViewBuilder
+    private var recordingControls: some View {
         if recordingCoordinator.isRecording(from: previewSource.recordingSource) {
-            Button("Stop Recording", systemImage: "stop.fill") {
+            Button {
                 Task {
                     await recordingCoordinator.stopRecording()
                 }
+            } label: {
+                Image(systemName: "stop.fill")
             }
-            .buttonStyle(.borderedProminent)
+            .help("Stop Recording")
+            .accessibilityLabel("Stop Recording")
+            .toolbarHint("Stop recording the current preview", hoveredHint: $hoveredToolbarHint)
         } else {
-            Button("Record", systemImage: "record.circle") {
+            Button {
                 Task {
                     await recordingCoordinator.startRecording(from: previewSource.recordingSource)
                 }
+            } label: {
+                Image(systemName: "record.circle")
             }
-            .buttonStyle(.bordered)
+            .help("Record")
+            .accessibilityLabel("Record")
+            .toolbarHint("Record the current preview", hoveredHint: $hoveredToolbarHint)
             .disabled(recordingCoordinator.recordingService.state.isBusy)
+        }
+        if case let .finished(url) = recordingCoordinator.recordingService.state {
+            Button {
+                NSWorkspace.shared.activateFileViewerSelecting([url])
+            } label: {
+                Image(systemName: "folder")
+            }
+            .help("Show Last Recording in Finder")
+            .accessibilityLabel("Show Last Recording in Finder")
+            .toolbarHint("Show the last recording in Finder", hoveredHint: $hoveredToolbarHint)
+        }
+    }
+
+    private var toolbarHint: String {
+        hoveredToolbarHint
+            ?? receiver.connectedPeerName.map { "Connected to \($0)" }
+            ?? "Ready to receive iPhone video"
+    }
+}
+
+private extension View {
+    func toolbarHint(_ hint: String, hoveredHint: Binding<String?>) -> some View {
+        onHover { isHovering in
+            if isHovering {
+                hoveredHint.wrappedValue = hint
+            } else if hoveredHint.wrappedValue == hint {
+                hoveredHint.wrappedValue = nil
+            }
         }
     }
 }

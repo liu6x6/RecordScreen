@@ -123,7 +123,7 @@ final class MacScreenCaptureService: NSObject, ObservableObject {
 
     func stop() async {
         guard let stream else { return }
-        try? await stream.removeStreamOutput(self, type: .screen)
+        try?  stream.removeStreamOutput(self, type: .screen)
         try? await stream.stopCapture()
         self.stream = nil
         isCapturing = false
