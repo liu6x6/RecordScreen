@@ -1,0 +1,23 @@
+{
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/IPhoneScreenCaptureService.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/IPhoneScreenCaptureService.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/IPhoneScreenCaptureService.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/IPhoneScreenCaptureService.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/IPhoneScreenCaptureService.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/IPhoneScreenCaptureService.swiftdeps"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/LocalReceiverServer.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/LocalReceiverServer.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/LocalReceiverServer.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/LocalReceiverServer.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/LocalReceiverServer.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/LocalReceiverServer.swiftdeps"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/MacScreenCaptureService.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/MacScreenCaptureService.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/MacScreenCaptureService.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/MacScreenCaptureService.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/MacScreenCaptureService.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/MacScreenCaptureService.swiftdeps"
+  }
+}

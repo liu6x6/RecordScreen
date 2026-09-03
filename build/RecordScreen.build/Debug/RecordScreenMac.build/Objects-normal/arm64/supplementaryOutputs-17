@@ -1,0 +1,23 @@
+{
+  "/Users/xiaolong/Documents/work/RecordScreen/Shared/Domain/StreamConnection.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/StreamConnection.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/StreamConnection.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/StreamConnection.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/StreamConnection.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/StreamConnection.swiftdeps"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/Shared/Networking/PeerHandshake.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/PeerHandshake.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/PeerHandshake.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/PeerHandshake.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/PeerHandshake.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/PeerHandshake.swiftdeps"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/Shared/Networking/Signaling.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/Signaling.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/Signaling.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/Signaling.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/Signaling.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/Signaling.swiftdeps"
+  }
+}

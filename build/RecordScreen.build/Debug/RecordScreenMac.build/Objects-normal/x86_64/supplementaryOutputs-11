@@ -1,0 +1,23 @@
+{
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/RecordingService.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService.swiftdeps"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/VideoFrameDelivery.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery.swiftdeps"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/WebRTCReceiver.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver.swiftdeps"
+  }
+}

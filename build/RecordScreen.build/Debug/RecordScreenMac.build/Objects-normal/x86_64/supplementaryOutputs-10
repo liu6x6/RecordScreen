@@ -1,0 +1,23 @@
+{
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/ReceiverService.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService.swiftdeps"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/RecordingCoordinator.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator.swiftdeps"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/RecordingDestinationService.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService.swiftdeps"
+  }
+}

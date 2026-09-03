@@ -1,0 +1,23 @@
+{
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Components/ReceiverStatusCard.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/ReceiverStatusCard.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/ReceiverStatusCard.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/ReceiverStatusCard.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/ReceiverStatusCard.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/ReceiverStatusCard.swiftdeps"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Components/RemoteVideoView.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/RemoteVideoView.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/RemoteVideoView.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/RemoteVideoView.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/RemoteVideoView.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/RemoteVideoView.swiftdeps"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Screens/ContinuityCameraPickerScreen.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/ContinuityCameraPickerScreen.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/ContinuityCameraPickerScreen.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/ContinuityCameraPickerScreen.dia",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/ContinuityCameraPickerScreen.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/arm64/ContinuityCameraPickerScreen.swiftdeps"
+  }
+}

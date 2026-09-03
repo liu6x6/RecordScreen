@@ -1,0 +1,309 @@
+{
+  "" : {
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMac-primary.dia",
+    "emit-module-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMac-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMac-primary-emit-module.dia",
+    "pch" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMac-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMac-primary.swiftdeps"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Components/AspectRatioWindowConfigurator.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AspectRatioWindowConfigurator.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AspectRatioWindowConfigurator.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AspectRatioWindowConfigurator.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AspectRatioWindowConfigurator.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AspectRatioWindowConfigurator.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AspectRatioWindowConfigurator.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AspectRatioWindowConfigurator.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AspectRatioWindowConfigurator~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Components/ContinuityCameraPreview.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPreview.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPreview.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPreview.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPreview.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPreview.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPreview.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPreview.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPreview~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Components/MacScreenPreview.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenPreview.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenPreview.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenPreview.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenPreview.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenPreview.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenPreview.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenPreview.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenPreview~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Components/ReceiverStatusCard.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverStatusCard.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverStatusCard.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverStatusCard.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverStatusCard.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverStatusCard.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverStatusCard.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverStatusCard.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverStatusCard~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Components/RemoteVideoView.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RemoteVideoView.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RemoteVideoView.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RemoteVideoView.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RemoteVideoView.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RemoteVideoView.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RemoteVideoView.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RemoteVideoView.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RemoteVideoView~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/RecordScreenMacApp.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMacApp.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMacApp.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMacApp.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMacApp.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMacApp.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMacApp.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMacApp.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordScreenMacApp~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Screens/ContinuityCameraPickerScreen.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPickerScreen.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPickerScreen.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPickerScreen.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPickerScreen.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPickerScreen.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPickerScreen.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPickerScreen.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraPickerScreen~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Screens/IPhoneScreenPickerScreen.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenPickerScreen.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenPickerScreen.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenPickerScreen.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenPickerScreen.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenPickerScreen.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenPickerScreen.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenPickerScreen.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenPickerScreen~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Screens/IPhoneScreenWindow.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenWindow.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenWindow.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenWindow.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenWindow.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenWindow.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenWindow.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenWindow.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenWindow~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Screens/MacScreenSourcePickerScreen.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenSourcePickerScreen.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenSourcePickerScreen.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenSourcePickerScreen.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenSourcePickerScreen.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenSourcePickerScreen.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenSourcePickerScreen.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenSourcePickerScreen.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenSourcePickerScreen~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Screens/ReceiverScreen.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverScreen.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverScreen.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverScreen.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverScreen.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverScreen.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverScreen.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverScreen.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverScreen~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Screens/RegionSelectionPicker.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RegionSelectionPicker.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RegionSelectionPicker.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RegionSelectionPicker.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RegionSelectionPicker.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RegionSelectionPicker.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RegionSelectionPicker.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RegionSelectionPicker.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RegionSelectionPicker~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Screens/WindowSelectionPicker.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WindowSelectionPicker.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WindowSelectionPicker.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WindowSelectionPicker.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WindowSelectionPicker.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WindowSelectionPicker.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WindowSelectionPicker.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WindowSelectionPicker.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WindowSelectionPicker~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/ContinuityCameraService.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraService.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraService.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraService.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraService.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraService.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraService.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraService.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ContinuityCameraService~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/IPhoneScreenCaptureService.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenCaptureService.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenCaptureService.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenCaptureService.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenCaptureService.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenCaptureService.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenCaptureService.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenCaptureService.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/IPhoneScreenCaptureService~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/LocalReceiverServer.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/LocalReceiverServer.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/LocalReceiverServer.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/LocalReceiverServer.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/LocalReceiverServer.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/LocalReceiverServer.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/LocalReceiverServer.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/LocalReceiverServer.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/LocalReceiverServer~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/MacScreenCaptureService.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenCaptureService.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenCaptureService.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenCaptureService.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenCaptureService.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenCaptureService.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenCaptureService.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenCaptureService.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/MacScreenCaptureService~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/ReceiverService.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ReceiverService~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/RecordingCoordinator.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingCoordinator~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/RecordingDestinationService.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingDestinationService~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/RecordingService.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/RecordingService~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/VideoFrameDelivery.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/VideoFrameDelivery~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/WebRTCReceiver.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCReceiver~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/RecordScreenMac/Services/WebRTCRecordingRenderer.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCRecordingRenderer.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCRecordingRenderer.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCRecordingRenderer.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCRecordingRenderer.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCRecordingRenderer.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCRecordingRenderer.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCRecordingRenderer.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/WebRTCRecordingRenderer~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/Shared/Diagnostics/AppLog.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AppLog.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AppLog.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AppLog.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AppLog.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AppLog.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AppLog.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AppLog.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/AppLog~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/Shared/Domain/StreamConnection.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/StreamConnection.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/StreamConnection.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/StreamConnection.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/StreamConnection.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/StreamConnection.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/StreamConnection.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/StreamConnection.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/StreamConnection~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/Shared/Networking/PeerHandshake.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/PeerHandshake.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/PeerHandshake.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/PeerHandshake.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/PeerHandshake.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/PeerHandshake.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/PeerHandshake.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/PeerHandshake.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/PeerHandshake~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/Shared/Networking/Signaling.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Signaling.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Signaling.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Signaling.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Signaling.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Signaling.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Signaling.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Signaling.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Signaling~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/Shared/Theme/Theme.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Theme.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Theme.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Theme.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Theme.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Theme.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Theme.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Theme.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/Theme~partial.swiftmodule"
+  },
+  "/Users/xiaolong/Documents/work/RecordScreen/Shared/ViewModifiers/ViewModifiers.swift" : {
+    "const-values" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ViewModifiers.swiftconstvalues",
+    "dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ViewModifiers.d",
+    "diagnostics" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ViewModifiers.dia",
+    "index-unit-output-path" : "/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ViewModifiers.o",
+    "llvm-bc" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ViewModifiers.bc",
+    "object" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ViewModifiers.o",
+    "swift-dependencies" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ViewModifiers.swiftdeps",
+    "swiftmodule" : "/Users/xiaolong/Documents/work/RecordScreen/build/RecordScreen.build/Debug/RecordScreenMac.build/Objects-normal/x86_64/ViewModifiers~partial.swiftmodule"
+  }
+}

@@ -6,6 +6,7 @@ enum RecordingSource: Sendable {
     case webRTC
     case continuityCamera
     case iPhoneScreen
+    case macScreen
 
     var title: String {
         switch self {
@@ -15,6 +16,8 @@ enum RecordingSource: Sendable {
             "iPhone Camera"
         case .iPhoneScreen:
             "iPhone Screen"
+        case .macScreen:
+            "Mac Screen"
         }
     }
 }
@@ -26,6 +29,7 @@ final class RecordingCoordinator: ObservableObject {
     private let receiver: ReceiverService
     private let continuityCamera: ContinuityCameraService
     private let screenCapture: IPhoneScreenCaptureService
+    private let macScreen: MacScreenCaptureService
     private let webRTCFrameRenderer = WebRTCRecordingRenderer()
     private var attachedWebRTCTrack: RTCVideoTrack?
     private var activeSource: RecordingSource?
@@ -33,11 +37,13 @@ final class RecordingCoordinator: ObservableObject {
     init(
         receiver: ReceiverService,
         continuityCamera: ContinuityCameraService,
-        screenCapture: IPhoneScreenCaptureService
+        screenCapture: IPhoneScreenCaptureService,
+        macScreen: MacScreenCaptureService
     ) {
         self.receiver = receiver
         self.continuityCamera = continuityCamera
         self.screenCapture = screenCapture
+        self.macScreen = macScreen
 
         recordingService.onStateChanged = { [weak self] _ in
             self?.objectWillChange.send()
@@ -60,6 +66,9 @@ final class RecordingCoordinator: ObservableObject {
         }
         screenCapture.onCaptureStateChanged = { [weak self] isCapturing in
             self?.captureStateChanged(isCapturing, for: .iPhoneScreen)
+        }
+        macScreen.onCaptureStateChanged = { [weak self] isCapturing in
+            self?.captureStateChanged(isCapturing, for: .macScreen)
         }
     }
 
@@ -115,6 +124,8 @@ final class RecordingCoordinator: ObservableObject {
             continuityCamera.isCapturing
         case .iPhoneScreen:
             screenCapture.isCapturing
+        case .macScreen:
+            macScreen.isCapturing
         }
     }
 
@@ -126,6 +137,8 @@ final class RecordingCoordinator: ObservableObject {
             continuityCamera.setVideoFrameHandler(frameHandler(for: source))
         case .iPhoneScreen:
             screenCapture.setVideoFrameHandler(frameHandler(for: source))
+        case .macScreen:
+            macScreen.setVideoFrameHandler(frameHandler(for: source))
         }
         AppLog.recording.info("Attached \(source.title, privacy: .public) to the recording pipeline.")
     }
@@ -141,6 +154,8 @@ final class RecordingCoordinator: ObservableObject {
             continuityCamera.setVideoFrameHandler(nil)
         case .iPhoneScreen:
             screenCapture.setVideoFrameHandler(nil)
+        case .macScreen:
+            macScreen.setVideoFrameHandler(nil)
         }
         AppLog.recording.info("Detached \(source.title, privacy: .public) from the recording pipeline.")
     }

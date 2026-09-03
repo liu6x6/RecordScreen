@@ -1,3 +1,4 @@
+import AppKit
 import SwiftUI
 
 struct ReceiverScreen: View {
@@ -5,10 +6,15 @@ struct ReceiverScreen: View {
     @ObservedObject var receiver: ReceiverService
     @ObservedObject var continuityCamera: ContinuityCameraService
     @ObservedObject var screenCapture: IPhoneScreenCaptureService
+    @ObservedObject var macScreen: MacScreenCaptureService
+    @ObservedObject var shareService: MacShareService
     @ObservedObject var recordingCoordinator: RecordingCoordinator
     @State private var previewSource: PreviewSource = .webRTC
     @State private var isShowingCameraPicker = false
     @State private var isShowingScreenPicker = false
+    @State private var isShowingMacScreenPicker = false
+    @State private var isShowingShareSetup = false
+    @State private var isShowingShareSheet = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: AppTheme.Spacing.medium) {
@@ -25,6 +31,12 @@ struct ReceiverScreen: View {
                 }
                 Button("Find iPhone Screen", systemImage: "rectangle.on.rectangle") {
                     isShowingScreenPicker = true
+                }
+                Button("Record Mac Screen", systemImage: "record.circle") {
+                    isShowingMacScreenPicker = true
+                }
+                Button("Share My Screen", systemImage: "antenna.radiowaves.left.and.right") {
+                    isShowingShareSetup = true
                 }
                 Button("Choose Recording Folder", systemImage: "folder.badge.gearshape") {
                     Task {
@@ -60,7 +72,16 @@ struct ReceiverScreen: View {
                 case .webRTC:
                     continuityCamera.stop()
                     screenCapture.stop()
+                    Task {
+                        await macScreen.stop()
+                    }
                 case .continuityCamera:
+                    screenCapture.stop()
+                    Task {
+                        await macScreen.stop()
+                    }
+                case .macScreen:
+                    continuityCamera.stop()
                     screenCapture.stop()
                 }
             }
@@ -72,6 +93,8 @@ struct ReceiverScreen: View {
                     ContinuityCameraPreview(session: continuityCamera.captureSession)
                 } else if previewSource == .webRTC, let remoteVideoTrack = receiver.remoteVideoTrack {
                     RemoteVideoView(videoTrack: remoteVideoTrack)
+                } else if previewSource == .macScreen, macScreen.isCapturing {
+                    MacScreenPreview(service: macScreen)
                 } else {
                     ContentUnavailableView(
                         previewSource.emptyStateTitle,
@@ -92,6 +115,12 @@ struct ReceiverScreen: View {
                 }
                 .disabled(!receiver.isReceiving)
                 Spacer()
+                if case let .finished(url) = recordingCoordinator.recordingService.state {
+                    Button("Show in Finder", systemImage: "folder") {
+                        NSWorkspace.shared.activateFileViewerSelecting([url])
+                    }
+                    .controlSize(.small)
+                }
                 Text(recordingCoordinator.recordingService.state.statusText)
                     .font(.caption)
                     .foregroundStyle(AppTheme.Color.secondaryText)
@@ -127,6 +156,34 @@ struct ReceiverScreen: View {
                 onDismiss: { isShowingScreenPicker = false }
             )
         }
+        .sheet(isPresented: $isShowingMacScreenPicker) {
+            MacScreenSourcePickerScreen(
+                screenCaptureService: macScreen,
+                onSourceSelected: {
+                    previewSource = .macScreen
+                    isShowingMacScreenPicker = false
+                },
+                onDismiss: { isShowingMacScreenPicker = false }
+            )
+        }
+        .sheet(isPresented: $isShowingShareSetup) {
+            MacScreenSourcePickerScreen(
+                screenCaptureService: macScreen,
+                onSourceSelected: {
+                    previewSource = .macScreen
+                    isShowingShareSetup = false
+                    isShowingShareSheet = true
+                },
+                onDismiss: { isShowingShareSetup = false }
+            )
+        }
+        .sheet(isPresented: $isShowingShareSheet) {
+            MacShareScreen(
+                shareService: shareService,
+                screenCaptureService: macScreen,
+                onDismiss: { isShowingShareSheet = false }
+            )
+        }
         .alert("Receiver Error", isPresented: Binding(
             get: { receiver.errorMessage != nil },
             set: { if !$0 { receiver.dismissError() } }
@@ -151,10 +208,28 @@ struct ReceiverScreen: View {
         } message: {
             Text(screenCapture.errorMessage ?? "")
         }
+        .alert("Mac Screen Capture Error", isPresented: Binding(
+            get: { macScreen.errorMessage != nil },
+            set: { if !$0 { macScreen.dismissError() } }
+        )) {
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text(macScreen.errorMessage ?? "")
+        }
+        .alert("Screen Sharing Error", isPresented: Binding(
+            get: { shareService.errorMessage != nil },
+            set: { if !$0 { shareService.dismissError() } }
+        )) {
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text(shareService.errorMessage ?? "")
+        }
         .onDisappear {
             Task {
                 await recordingCoordinator.stopRecording()
+                await macScreen.stop()
             }
+            shareService.disconnect()
             continuityCamera.stop()
         }
     }
@@ -183,6 +258,7 @@ struct ReceiverScreen: View {
 private enum PreviewSource: String, CaseIterable, Identifiable {
     case webRTC
     case continuityCamera
+    case macScreen
 
     var id: Self { self }
 
@@ -190,6 +266,7 @@ private enum PreviewSource: String, CaseIterable, Identifiable {
         switch self {
         case .webRTC: "WebRTC Stream"
         case .continuityCamera: "iPhone Camera"
+        case .macScreen: "Mac Screen"
         }
     }
 
@@ -197,6 +274,7 @@ private enum PreviewSource: String, CaseIterable, Identifiable {
         switch self {
         case .webRTC: "No WebRTC Video"
         case .continuityCamera: "No iPhone Camera Selected"
+        case .macScreen: "No Mac Screen Selected"
         }
     }
 
@@ -204,6 +282,7 @@ private enum PreviewSource: String, CaseIterable, Identifiable {
         switch self {
         case .webRTC: "video.slash"
         case .continuityCamera: "iphone.slash"
+        case .macScreen: "display.trianglebadge.exclamationmark"
         }
     }
 
@@ -211,6 +290,7 @@ private enum PreviewSource: String, CaseIterable, Identifiable {
         switch self {
         case .webRTC: "Start the receiver, then connect from the iPhone app."
         case .continuityCamera: "Find and select an iPhone camera connected to this Mac."
+        case .macScreen: "Choose a display, window, or region to record."
         }
     }
 
@@ -220,6 +300,8 @@ private enum PreviewSource: String, CaseIterable, Identifiable {
             .webRTC
         case .continuityCamera:
             .continuityCamera
+        case .macScreen:
+            .macScreen
         }
     }
 }
