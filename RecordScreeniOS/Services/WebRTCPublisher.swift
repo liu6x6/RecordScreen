@@ -17,6 +17,9 @@ final class WebRTCPublisher: NSObject, ObservableObject, StreamPublisher {
     private var queuedRemoteCandidates: [RTCIceCandidate] = []
     private var hasRemoteDescription = false
     private var isPublishing = false
+    #if DEBUG
+    private let videoStatistics = WebRTCVideoStatistics()
+    #endif
 
     func startPublishing(configuration: StreamConfiguration) async throws {
         guard !isPublishing else { return }
@@ -241,6 +244,9 @@ final class WebRTCPublisher: NSObject, ObservableObject, StreamPublisher {
     }
 
     private func tearDown() {
+        #if DEBUG
+        videoStatistics.stop()
+        #endif
         videoCapturer?.stopCapture()
         peerConnection?.close()
         queuedRemoteCandidates.removeAll(keepingCapacity: false)
@@ -299,6 +305,11 @@ private extension WebRTCPublisher {
         AppLog.webRTC.info("iPhone ICE connection state: \(String(describing: newState), privacy: .public).")
         switch newState {
         case .connected, .completed:
+            #if DEBUG
+            if let peerConnection {
+                videoStatistics.start(on: peerConnection, direction: .outbound)
+            }
+            #endif
             state = .connected
         case .disconnected:
             if isPublishing {

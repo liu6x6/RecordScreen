@@ -16,6 +16,8 @@
 	<string>RecordScreen uses the camera to publish live video.</string>
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>RecordScreen uses your local network to find and connect to a Mac receiver.</string>
+	<key>UILaunchScreen</key>
+	<dict/>
 	<key>UISupportedInterfaceOrientations</key>
 	<array>
 		<string>UIInterfaceOrientationLandscapeLeft</string>

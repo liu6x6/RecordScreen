@@ -64,16 +64,23 @@ final class LocalReceiverServer: SignalingTransport {
         var data = try JSONEncoder().encode(message)
         AppLog.signaling.info("Mac sending signaling message: \(message.kind.rawValue, privacy: .public).")
         data.append(0x0A)
-        activeConnection.send(content: data, completion: .contentProcessed { [weak self] error in
-            guard let error else { return }
+        activeConnection.send(content: data, completion: .contentProcessed { [weak self, weak activeConnection] error in
+            guard let error, let activeConnection else { return }
             Task { @MainActor in
-                self?.fail(error)
+                guard let self, self.activeConnection === activeConnection else { return }
+                self.fail(error)
             }
         })
     }
 
     func disconnect() {
         closeActiveConnection(notify: true)
+    }
+
+    func discardFailedPeer() {
+        guard activeConnection != nil else { return }
+        AppLog.signaling.notice("Closing failed peer's TCP signaling connection; receiver is still listening.")
+        closeActiveConnection(notify: false)
     }
 
     private func accept(_ connection: NWConnection) {

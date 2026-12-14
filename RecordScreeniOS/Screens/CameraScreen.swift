@@ -13,13 +13,16 @@ struct CameraScreen: View {
             AppTheme.Color.videoSurface
                 .ignoresSafeArea()
 
-            if let localVideoTrack = publisher.localVideoTrack {
-                CameraPreview(videoTrack: localVideoTrack)
-                    .frame(maxWidth: .infinity, maxHeight: .infinity)
-            } else {
-                NativeCameraPreview(session: camera.captureSession)
-                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+            Group {
+                if let localVideoTrack = publisher.localVideoTrack {
+                    CameraPreview(videoTrack: localVideoTrack)
+                } else {
+                    NativeCameraPreview(session: camera.captureSession)
+                }
             }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .clipped()
+            .ignoresSafeArea()
 
             StreamControlOverlay(
                 state: streamState,

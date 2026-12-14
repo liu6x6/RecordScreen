@@ -12,6 +12,9 @@ final class WebRTCReceiver: NSObject {
     private var peerConnection: RTCPeerConnection?
     private var queuedRemoteCandidates: [RTCIceCandidate] = []
     private var hasRemoteDescription = false
+    #if DEBUG
+    private let videoStatistics = WebRTCVideoStatistics()
+    #endif
 
     func prepare() throws {
         guard peerConnection == nil else { return }
@@ -87,6 +90,9 @@ final class WebRTCReceiver: NSObject {
     }
 
     func stop() {
+        #if DEBUG
+        videoStatistics.stop()
+        #endif
         peerConnection?.close()
         queuedRemoteCandidates.removeAll(keepingCapacity: false)
         hasRemoteDescription = false
@@ -191,8 +197,10 @@ extension WebRTCReceiver: RTCPeerConnectionDelegate {
     }
 
     nonisolated func peerConnection(_ peerConnection: RTCPeerConnection, didChange newState: RTCIceConnectionState) {
+        let connectionID = ObjectIdentifier(peerConnection)
         Task { @MainActor [weak self] in
-            self?.handleICEConnectionState(newState)
+            guard let self, self.peerConnection.map(ObjectIdentifier.init) == connectionID else { return }
+            self.handleICEConnectionState(newState)
         }
     }
 
@@ -225,8 +233,10 @@ extension WebRTCReceiver: RTCPeerConnectionDelegate {
     }
 
     nonisolated func peerConnection(_ peerConnection: RTCPeerConnection, didChange newState: RTCPeerConnectionState) {
+        let connectionID = ObjectIdentifier(peerConnection)
         Task { @MainActor [weak self] in
-            self?.handlePeerConnectionState(newState)
+            guard let self, self.peerConnection.map(ObjectIdentifier.init) == connectionID else { return }
+            self.handlePeerConnectionState(newState)
         }
     }
 }
@@ -241,6 +251,11 @@ private extension WebRTCReceiver {
         AppLog.webRTC.info("Mac ICE connection state: \(String(describing: newState), privacy: .public).")
         switch newState {
         case .connected, .completed:
+            #if DEBUG
+            if let peerConnection {
+                videoStatistics.start(on: peerConnection, direction: .inbound)
+            }
+            #endif
             onConnectionStateChanged?(.connected)
         case .disconnected:
             onConnectionStateChanged?(.reconnecting)

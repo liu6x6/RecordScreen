@@ -107,6 +107,7 @@ final class ReceiverService: ObservableObject, StreamReceiver {
     }
 
     private func handleConnectionFailure(_ error: Error) {
+        server?.discardFailedPeer()
         webRTCReceiver.stop()
         remoteVideoTrack = nil
         connectedPeerName = nil
