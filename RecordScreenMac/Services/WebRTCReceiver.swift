@@ -20,7 +20,7 @@ final class WebRTCReceiver: NSObject {
         guard peerConnection == nil else { return }
 
         AppLog.webRTC.info("Preparing Mac WebRTC receiver.")
-        let factory = RTCPeerConnectionFactory()
+        let factory = WebRTCVideoCodecFactory.makePeerConnectionFactory()
         let configuration = RTCConfiguration()
         configuration.sdpSemantics = .unifiedPlan
         configuration.bundlePolicy = .maxBundle

@@ -43,6 +43,17 @@ https://github.com/stasel/WebRTC.git
 
 不要随意升级该依赖；升级 WebRTC 后必须在 iOS 真机和 macOS 上重新验证协商、编码、渲染和动态库嵌入。
 
+两端视频连接使用共享 `WebRTCVideoCodecFactory` 声明 H.264 Level 4.0，支持 1080p / 30 fps。不要改回 macOS 默认的 Level 3.1：该等级不能编码 1080p，会导致自适应分辨率升高后停止输出视频，但 ICE 连接可能仍保持正常。修改此配置后，需要重新运行两个 App。
+
+### 视频编解码回归测试
+
+```bash
+xcodebuild test -project RecordScreen.xcodeproj -scheme WebRTCVideoCodecTests \
+  -destination 'platform=macOS,arch=arm64' CODE_SIGNING_ALLOWED=NO
+```
+
+测试覆盖双端 H.264 协商、旧 Level 3.1 接收端兼容、720p 升到 1080p 后持续 600 帧编解码，以及竖屏 1080p。测试使用真实 WebRTC / VideoToolbox，不需要相机；真机采集和局域网长时间推流仍需单独验证。
+
 ## 快速运行
 
 1. 用 Xcode 打开 `RecordScreen.xcodeproj`，等待 WebRTC Package 解析完成。

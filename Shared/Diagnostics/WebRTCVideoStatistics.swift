@@ -73,11 +73,12 @@ final class WebRTCVideoStatistics {
         }
         for stream in streams {
             let values = stream.values
-            let codec = (values["codecId"] as? String)
-                .flatMap { report.statistics[$0]?.values["mimeType"] as? String } ?? "unknown"
+            let codecStats = (values["codecId"] as? String).flatMap { report.statistics[$0] }
+            let codec = codecStats?.values["mimeType"] as? String ?? "unknown"
+            let format = codecStats?.values["sdpFmtpLine"] as? String ?? "unknown"
             let counters = fields(direction.fields, in: values)
             let path = selectedPath(for: stream, in: report)
-            AppLog.webRTC.info("\(direction.label, privacy: .public): codec=\(codec, privacy: .public) \(counters, privacy: .public) \(path, privacy: .public)")
+            AppLog.webRTC.info("\(direction.label, privacy: .public): codec=\(codec, privacy: .public) fmtp=\(format, privacy: .public) \(counters, privacy: .public) \(path, privacy: .public)")
         }
     }
 

@@ -30,7 +30,7 @@ final class WebRTCPublisher: NSObject, ObservableObject, StreamPublisher {
         state = .preparing
         AppLog.webRTC.info("Preparing iPhone WebRTC publisher.")
         do {
-            let factory = RTCPeerConnectionFactory()
+            let factory = WebRTCVideoCodecFactory.makePeerConnectionFactory()
             let peerConnection = try makePeerConnection(factory: factory)
             let source = factory.videoSource()
             let capturer = RTCCameraVideoCapturer(delegate: source)
